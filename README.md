@@ -5,7 +5,7 @@ Iâ€™m an in-house SEO and link building specialist based in Batumi, Georgia. Iâ€
 ## Selected SEO work
 
 - **Digital PR: [How kids spend time outdoors across 24 U.S. states](https://findmykids.org/blog/en/childrens-outdoor-activity).** I worked on the story and the outreach angle. The published article is credited to the Findmykids Research Team.
-- **Prospect research workflow.** I prototyped a browser tool to standardize how I record link research metrics in a spreadsheet. I check topical relevance and audience fit alongside authority and traffic, then manually review the site before outreach. The original extension and work data are not public.
+- **[Prospect research workflow](https://github.com/MihstaV/seo-prospect-research).** I prototyped a browser tool to standardize how I record link research metrics in a spreadsheet. I check topical relevance and audience fit alongside authority and traffic, then manually review the site before outreach. The original extension and work data are not public.
 
 ## Other projects
 
