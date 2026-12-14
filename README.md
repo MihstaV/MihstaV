@@ -1,36 +1,17 @@
-### Привет! Я Михста 👋
+# Mikhail Vialtcev | Link Building & SEO
 
-Организатор и инструктор лазертаг-клуба «Горный Кот» в Батуми. Делаю приложения под реальные задачи:
-сначала сам упираюсь в проблему на игре, потом пишу инструмент, который её решает, и проверяю его на живых играх.
-Разрабатываю вместе с ИИ-ассистентом (Claude): от архитектуры и протоколов до тестов и выкладки.
+I’m an in-house SEO and link building specialist based in Batumi, Georgia. I’ve worked on publisher outreach for the U.S. market, from vetting sites and pitching story ideas to checking live placements. I also build small tools to cut down on repetitive research.
 
-*Laser-tag club organiser in Batumi building the tools the games need: native Android apps talking to hardware over Bluetooth and IR, offline-first PWAs with cloud sync, and commercial web apps.*
+## Selected SEO work
 
-## Проекты
+- **Digital PR: [How kids spend time outdoors across 24 U.S. states](https://findmykids.org/blog/en/childrens-outdoor-activity).** I worked on the story and the outreach angle. The published article is credited to the Findmykids Research Team.
+- **Prospect research workflow.** I prototyped a browser tool to standardize how I record link research metrics in a spreadsheet. I check topical relevance and audience fit alongside authority and traffic, then manually review the site before outreach. The original extension and work data are not public.
 
-**Лазертаг**
+## Other projects
 
-| Проект | Что это | Стек |
-|---|---|---|
-| [lasertag-stats-admin](https://github.com/MihstaV/lasertag-stats-admin) | Два Android-приложения для автоматов LaserWar: считывание журналов боя по Bluetooth, деление на раунды, честный подсчёт урона, отчёты PDF и Excel; настройка автоматов, пресетов и звуков | Java, Android SDK, Bluetooth SPP |
-| [lasertag-cards](https://github.com/MihstaV/lasertag-cards) | PWA клуба: карточки игроков, итоги игры, награды, разбор раундов, публичная статистика; работает на арене без интернета | JavaScript, Canvas, IndexedDB, Firebase |
-| [lasertag-pult](https://github.com/MihstaV/lasertag-pult) | ИК-пульт ведущего в телефоне: команды тагерам и управление RGB-подсветкой арены | Java, Android, ИК-протоколы MilesTag 2 и NEC |
+- [Lasertag Cards](https://github.com/MihstaV/lasertag-cards): an offline-first app for player cards, scores, and match reports, with Firebase sync.
+- [STARFIX Wheel of Balance](https://github.com/MihstaV/starfix-wheel-of-balance): a case study of a web app and Telegram Mini App for an online school. The source code is private.
+- [Mafia Host](https://github.com/MihstaV/mafia-host): a web app for running rounds and keeping game statistics across multiple hosts.
+- [Laser tag stats for Android](https://github.com/MihstaV/lasertag-stats-admin): imports match logs over Bluetooth and turns them into round reports. [Arena remote](https://github.com/MihstaV/lasertag-pult) is a separate Android utility for game equipment.
 
-**Игры**
-
-| Проект | Что это | Стек |
-|---|---|---|
-| [mafia-host](https://github.com/MihstaV/mafia-host) | Приложение ведущего «Мафии»: ночь и голосование, статистика, награды, рейтинги за месяц и сезон, игра без ведущего по QR-коду, общая база для нескольких ведущих | JavaScript, PWA, Firebase, Playwright |
-
-**Коммерческие**
-
-| Проект | Что это | Стек |
-|---|---|---|
-| [starfix-wheel-of-balance](https://github.com/MihstaV/starfix-wheel-of-balance) | PWA и Telegram Mini App для онлайн-школы: квиз, «колесо баланса», персональный маршрут, оплата, админка. Код закрыт, в репозитории описание проекта | JavaScript, Firebase, Cloudflare, Node.js, Docker |
-
-## Чем занимаюсь
-
-- Android-приложения без лишних зависимостей, работа с железом по Bluetooth и ИК
-- PWA, которые работают без сети и синхронизируются с облаком
-- Авторизация через Telegram, Google и Яндекс ID, приём оплаты, правила доступа к данным
-- Автотесты: модульные, браузерные (Playwright), проверка правил Firestore
+[LinkedIn](https://www.linkedin.com/in/mikhail-vialtcev-016418297/)
