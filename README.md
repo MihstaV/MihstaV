@@ -8,12 +8,12 @@ brief developers in their own terms and build small tools that take repetitive r
 
 ## Experience
 
-**Freelance SEO & Link Building Specialist** · Aug 2024 – present · remote
+**Freelance SEO & Link Building Specialist** · Aug 2024 – present · remote<br>
 Outreach, guest posts and link insertions for independent projects. Competitor research, donor relevance and
 traffic assessment, placement negotiation and monitoring of published links. Technical audits and SEO briefs
 for developers and writers.
 
-**SEO Specialist (Link Building), Findmykids** · Oct 2025 – Nov 2026 · remote
+**SEO Specialist (Link Building), Findmykids** · Oct 2025 – Nov 2026 · remote<br>
 Link building outreach for Findmykids and Kids360, mainly for the U.S. market. Publisher research and site
 evaluation in Ahrefs, placement negotiation, spend tracking, link and indexation checks. Helped develop
 data-driven stories and edited multilingual SEO content.
